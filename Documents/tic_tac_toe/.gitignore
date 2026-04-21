@@ -1,0 +1,6 @@
+*.class
+*.class
+*.log
+*.jar
+bin/
+target/
